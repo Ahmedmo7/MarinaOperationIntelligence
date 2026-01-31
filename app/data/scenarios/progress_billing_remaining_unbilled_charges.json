@@ -1,0 +1,77 @@
+{
+  "scenario_id": "progress_billing_remaining_unbilled_charges",
+  "description": "Progress billing completed but final charges remain unbilled",
+  "estimates": [],
+  "work_orders": [
+    {
+      "id": "WO-2024-038",
+      "source_estimate_id": "EST-2024-012",
+      "status": "complete",
+      "order_type": "retail",
+      "created_at": "2024-01-10T09:00:00Z",
+      "operations": [
+        {
+          "id": "WO-OP-038-01",
+          "operation_code": "ENG-REPL",
+          "status": "complete",
+          "description": "Engine replacement - Twin 350HP",
+          "gl_account_present": true,
+          "charges": [
+            {
+              "id": "WO-CHG-038-001",
+              "kind": "parts",
+              "amount": 45000.00,
+              "start_date": "2024-01-10",
+              "end_date": "2024-01-15",
+              "billed": true
+            },
+            {
+              "id": "WO-CHG-038-002",
+              "kind": "labor",
+              "amount": 8500.00,
+              "start_date": "2024-01-10",
+              "end_date": "2024-01-18",
+              "billed": true
+            },
+            {
+              "id": "WO-CHG-038-003",
+              "kind": "labor",
+              "amount": 2400.00,
+              "start_date": "2024-01-19",
+              "end_date": "2024-01-22",
+              "billed": false
+            },
+            {
+              "id": "WO-CHG-038-004",
+              "kind": "misc",
+              "amount": 650.00,
+              "start_date": "2024-01-20",
+              "end_date": "2024-01-22",
+              "billed": false
+            },
+            {
+              "id": "WO-CHG-038-005",
+              "kind": "parts",
+              "amount": 1200.00,
+              "start_date": "2024-01-21",
+              "end_date": "2024-01-22",
+              "billed": false
+            }
+          ]
+        }
+      ],
+      "invoices": [
+        {
+          "id": "INV-2024-087",
+          "work_order_id": "WO-2024-038",
+          "created_at": "2024-01-16T14:30:00Z",
+          "charge_ids": [
+            "WO-CHG-038-001",
+            "WO-CHG-038-002"
+          ],
+          "total": 53500.00
+        }
+      ]
+    }
+  ]
+}

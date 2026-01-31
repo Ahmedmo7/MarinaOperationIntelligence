@@ -1,0 +1,67 @@
+{
+  "scenario_id": "billing_blocked_missing_required_fields",
+  "description": "Work complete but billing blocked by missing required data fields",
+  "estimates": [],
+  "work_orders": [
+    {
+      "id": "WO-2024-055",
+      "source_estimate_id": null,
+      "status": "complete",
+      "order_type": "warranty",
+      "created_at": "2024-01-18T11:00:00Z",
+      "operations": [
+        {
+          "id": "WO-OP-055-01",
+          "operation_code": "ELECT-DIAG",
+          "status": "complete",
+          "description": "Electrical system diagnostic",
+          "gl_account_present": false,
+          "charges": [
+            {
+              "id": "WO-CHG-055-001",
+              "kind": "labor",
+              "amount": 420.00,
+              "start_date": "2024-01-18",
+              "end_date": "2024-01-19",
+              "billed": false
+            }
+          ]
+        },
+        {
+          "id": "WO-OP-055-02",
+          "operation_code": "ELECT-REPAIR",
+          "status": "complete",
+          "description": "Replace faulty wiring harness",
+          "gl_account_present": true,
+          "charges": [
+            {
+              "id": "WO-CHG-055-002",
+              "kind": "labor",
+              "amount": 580.00,
+              "start_date": "2024-01-19",
+              "end_date": null,
+              "billed": false
+            },
+            {
+              "id": "WO-CHG-055-003",
+              "kind": "parts",
+              "amount": 890.00,
+              "start_date": "2024-01-19",
+              "end_date": null,
+              "billed": false
+            },
+            {
+              "id": "WO-CHG-055-004",
+              "kind": "sublet",
+              "amount": 1250.00,
+              "start_date": "2024-01-20",
+              "end_date": "2024-01-22",
+              "billed": false
+            }
+          ]
+        }
+      ],
+      "invoices": []
+    }
+  ]
+}

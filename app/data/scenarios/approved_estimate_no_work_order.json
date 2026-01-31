@@ -1,0 +1,42 @@
+{
+  "scenario_id": "approved_estimate_no_work_order",
+  "description": "Customer estimate approved but work order never created - revenue at risk",
+  "estimates": [
+    {
+      "id": "EST-2024-001",
+      "customer_id": "CUST-456",
+      "boat_id": "BOAT-789",
+      "status": "approved",
+      "approved_at": "2024-01-15T10:30:00Z",
+      "total_amount": 4250.00,
+      "operations": [
+        {
+          "id": "EST-OP-001",
+          "operation_code": "ENG-TUNE",
+          "status": "open",
+          "description": "Annual engine tune-up and service",
+          "gl_account_present": true,
+          "charges": [
+            {
+              "id": "EST-CHG-001",
+              "kind": "labor",
+              "amount": 850.00,
+              "start_date": "2024-01-15",
+              "end_date": null,
+              "billed": false
+            },
+            {
+              "id": "EST-CHG-002",
+              "kind": "parts",
+              "amount": 3400.00,
+              "start_date": "2024-01-15",
+              "end_date": null,
+              "billed": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "work_orders": []
+}

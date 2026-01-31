@@ -1,0 +1,67 @@
+{
+  "scenario_id": "completed_work_order_not_billed",
+  "description": "Work completed and closed but invoice never generated - revenue leakage",
+  "estimates": [],
+  "work_orders": [
+    {
+      "id": "WO-2024-042",
+      "source_estimate_id": null,
+      "status": "complete",
+      "order_type": "retail",
+      "created_at": "2024-01-20T08:00:00Z",
+      "operations": [
+        {
+          "id": "WO-OP-042-01",
+          "operation_code": "HULL-CLEAN",
+          "status": "complete",
+          "description": "Bottom cleaning and hull inspection",
+          "gl_account_present": true,
+          "charges": [
+            {
+              "id": "WO-CHG-042-001",
+              "kind": "labor",
+              "amount": 650.00,
+              "start_date": "2024-01-20",
+              "end_date": "2024-01-22",
+              "billed": false
+            },
+            {
+              "id": "WO-CHG-042-002",
+              "kind": "misc",
+              "amount": 125.00,
+              "start_date": "2024-01-20",
+              "end_date": "2024-01-22",
+              "billed": false
+            }
+          ]
+        },
+        {
+          "id": "WO-OP-042-02",
+          "operation_code": "PROP-SERV",
+          "status": "complete",
+          "description": "Propeller service and alignment",
+          "gl_account_present": true,
+          "charges": [
+            {
+              "id": "WO-CHG-042-003",
+              "kind": "labor",
+              "amount": 320.00,
+              "start_date": "2024-01-21",
+              "end_date": "2024-01-22",
+              "billed": false
+            },
+            {
+              "id": "WO-CHG-042-004",
+              "kind": "parts",
+              "amount": 180.00,
+              "start_date": "2024-01-21",
+              "end_date": "2024-01-22",
+              "billed": false
+            }
+          ]
+        }
+      ],
+      "invoices": []
+    }
+  ]
+}

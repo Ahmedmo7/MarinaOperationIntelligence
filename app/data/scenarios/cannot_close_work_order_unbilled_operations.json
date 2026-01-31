@@ -1,0 +1,67 @@
+{
+  "scenario_id": "cannot_close_work_order_unbilled_operations",
+  "description": "Attempting to close work order but operations have unbilled charges",
+  "estimates": [],
+  "work_orders": [
+    {
+      "id": "WO-2024-063",
+      "source_estimate_id": "EST-2024-018",
+      "status": "complete",
+      "order_type": "retail",
+      "created_at": "2024-01-22T07:30:00Z",
+      "operations": [
+        {
+          "id": "WO-OP-063-01",
+          "operation_code": "CANVAS-REP",
+          "status": "complete",
+          "description": "Canvas and upholstery repair",
+          "gl_account_present": true,
+          "charges": [
+            {
+              "id": "WO-CHG-063-001",
+              "kind": "labor",
+              "amount": 1200.00,
+              "start_date": "2024-01-22",
+              "end_date": "2024-01-25",
+              "billed": false
+            },
+            {
+              "id": "WO-CHG-063-002",
+              "kind": "parts",
+              "amount": 850.00,
+              "start_date": "2024-01-23",
+              "end_date": "2024-01-25",
+              "billed": false
+            }
+          ]
+        },
+        {
+          "id": "WO-OP-063-02",
+          "operation_code": "DETL-EXT",
+          "status": "complete",
+          "description": "Exterior detailing and polish",
+          "gl_account_present": true,
+          "charges": [
+            {
+              "id": "WO-CHG-063-003",
+              "kind": "labor",
+              "amount": 450.00,
+              "start_date": "2024-01-26",
+              "end_date": "2024-01-26",
+              "billed": false
+            },
+            {
+              "id": "WO-CHG-063-004",
+              "kind": "misc",
+              "amount": 120.00,
+              "start_date": "2024-01-26",
+              "end_date": "2024-01-26",
+              "billed": false
+            }
+          ]
+        }
+      ],
+      "invoices": []
+    }
+  ]
+}
