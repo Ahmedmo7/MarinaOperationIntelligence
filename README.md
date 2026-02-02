@@ -214,15 +214,3 @@ Detailed issue explanations with actionable guidance:
 - Primary action button
 - Expandable resolution steps and evidence
 
----
-
-## Production Considerations
-
-1. **Error Handling**: Add comprehensive logging and monitoring
-2. **API Key Management**: Use secrets manager, not environment variables
-3. **Rate Limiting**: Implement OpenAI rate limit handling
-4. **Caching**: Cache LLM responses for identical scenarios
-5. **Async Processing**: Use async/await for LLM calls
-6. **Database**: Replace JSON fixtures with real database
-7. **Authentication**: Add user authentication to API
-8. **Monitoring**: Track detection accuracy, LLM costs, error rates
